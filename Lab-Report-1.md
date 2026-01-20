@@ -18,27 +18,41 @@
 * Create a OneNote page for note-taking
 ## Test Equipment
 1. Fluke 87-V Digital Multimeter (DMM)
-2. Oscilloscope Tektronix TS2012
-3. Function Generator
-4. Power Supply
+2. Oscilloscope Tektronix TS2012 (O-scope)
+3. Function Generator (FG)
+4. DC Power Supply (DCPS)
 ## Test Procedures
 * Set up DMM
 > * Place red measuring prong into the far right hole on the bottom (V Ohms)
 > * Place black measuring prong into the black COM hole
->>>>>>>>>>><img width="156" height="87" alt="image" src="https://github.com/user-attachments/assets/00c5c670-2241-471f-be58-51bcd20c9edf" /> 
+>>>>>>>>>><img width="156" height="87" alt="image" src="https://github.com/user-attachments/assets/00c5c670-2241-471f-be58-51bcd20c9edf" /> 
 > 
->>>>>>>>Figure 1: Holes on the bottom of the DMM
-* Measure various resistors
-> * Record the resistor's value in your Excel sheet. (Be sure to include color code, expected resistance, and maximum/minimum values within the tolerance.)
+>>>>>>>Figure 1: Holes on the bottom of the DMM
+1. Measure various resistors
+> * Record the resistor's value in your Excel sheet (Be sure to include the color code, expected resistance, and maximum/minimum values within the tolerance.)
 >>>>>>>><img width="295" height="381" alt="image" src="https://github.com/user-attachments/assets/c8873676-6d7a-49c6-b3a6-8f1414b5fbbc" />
 > 
->>>>>>>>>>>Figure 2: Excel Sheet Set up
+>>>>>>>>>Figure 2: Excel table set up for Resistors
 > * Set DMM to the Ohms setting
 > * Connect one end of the resistor to the red prong and the other to the black prong
 > * Record the displayed resistor value in your Excel sheet under "_Actual_"
-
-*Measure various capacitors
-> * 
+> * highlight any resistor not within tolerance in red
+>>>>>>>><img width="300" height="66" alt="image" src="https://github.com/user-attachments/assets/4e2aa82f-c6c0-41f8-936b-9314f79356af" />
+>
+>>>>>>>>>>Figure 3: Highlighted resistor
+2. Measure various capacitors
+> * Record capacitors value in your Excel sheet (Be sure to include the reading code, value, tolerance, and if it is polarized or non-polarized)
+>>>>>>>><img width="247" height="412" alt="image" src="https://github.com/user-attachments/assets/3c1a81ed-b98e-4569-8d33-7ba235cd833c" />
+>
+>>>>>>>>>Figure 4: Excel table set up for Capacitors
+> * Set DMM to capacitance setting
+> * Connect one end of the capacitor to the red prong and the other to the black prong
+> * Record the displayed capacitance value in your Excel sheet under "_Actual_"
+> * highlight any capacitor not within tolerance in red
+>>>>>>>>><img width="250" height="87" alt="image" src="https://github.com/user-attachments/assets/bf92f1ef-91ed-4213-abeb-19cfbe81ddd9" />
+>
+>>>>>>>>>>Figure 5: Highlighted capacitor
+3. Measure voltage output of the DCPS
 
 # Results
 
