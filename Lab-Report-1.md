@@ -54,6 +54,8 @@
 >>>>>>>>>>Figure 5: Highlighted capacitor
 3. Measure voltage output of the DCPS
 
+4. Measure FG outputs
+
 # Results
 
 # Discussion
