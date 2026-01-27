@@ -57,7 +57,12 @@ The goal of this lab is to familiarize ourselves with the equipment in the lab a
 4. Measure FG outputs
 
 # Results
+These are the results for the resistor values
 >>>>>>>>>>![ExcRes](https://github.com/user-attachments/assets/e9dde67f-e23f-45fd-b468-e5d1cc6c82df)
+
+These are the results for the capacitances
+>>>>>>>>>>![ExcCap](https://github.com/user-attachments/assets/477d23d1-9ac6-4855-be4c-5c34b3cf1bf3)
+
 
 # Discussion
 When asked if all our resistors and capacitors fall within tolerance, we noticed two that did not. When looking at what the values for the resistor and capacitor came out to be, as well as what type of resistor/capacitor it was, it became clear why they were not in tolerance. Those small of values are almost impossible for the DMM to reliably pick up, especially when accounting for its internal resistance and capacitance. This is why in reality the resistor and capacitor are highly likely to actually be inside tolerance.
