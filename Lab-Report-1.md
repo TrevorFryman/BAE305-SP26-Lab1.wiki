@@ -72,8 +72,9 @@ These are the results for the FG
 
 # Discussion
 When asked if all our resistors and capacitors fall within tolerance, we noticed two that did not. When looking at what the values for the resistor and capacitor came out to be, as well as what type of resistor/capacitor it was, it became clear why they were not in tolerance. Those small of values are almost impossible for the DMM to reliably pick up, especially when accounting for its internal resistance and capacitance. This is why in reality the resistor and capacitor are highly likely to actually be inside tolerance.
->*For the first highlighted discussion question, it asks whether or not the DC voltages agree with each other. Given the data we collected in lab, its >*safe to assume that the voltages are within tolerance. In saying this, we are saying that the instruments agree with each other.
+> * For the first highlighted discussion question, it asks whether or not the DC voltages agree with each other. Given the data we collected in lab, its > * safe to assume that the voltages are within tolerance. In saying this, we are saying that the instruments agree with each other.
 >
->*For the second highlighted discussion question, it asks if the function generator and values agree with each other. I would again say that they do, >*given the voltages, frequencies, and resistors. 
+> * For the second highlighted discussion question, it asks if the function generator and values agree with each other. I would again say that they do, 
+> * given the voltages, frequencies, and resistors. 
 
 # Conclusion
