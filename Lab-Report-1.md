@@ -51,7 +51,7 @@ The goal of this lab is to familiarize ourselves with the equipment in the lab a
 > * highlight any capacitor not within tolerance in red
 >>>>>>>>><img width="250" height="87" alt="image" src="https://github.com/user-attachments/assets/bf92f1ef-91ed-4213-abeb-19cfbe81ddd9" />
 >
->>>>>>>>>>Figure 5: Highlighted capacitor
+>>>>>>>>>Figure 5: Highlighted capacitor
 3. Measure voltage output of the DCPS
 
 4. Measure FG outputs
@@ -59,19 +59,30 @@ The goal of this lab is to familiarize ourselves with the equipment in the lab a
 # Results
 These are the results for the resistor values
 >>>>>>>>>>![ExcRes](https://github.com/user-attachments/assets/e9dde67f-e23f-45fd-b468-e5d1cc6c82df)
+>
+>>>>>>>>>>Figure 6: Resistor Values
 
 These are the results for the capacitances
 >>>>>>>>>>![ExcCap](https://github.com/user-attachments/assets/477d23d1-9ac6-4855-be4c-5c34b3cf1bf3)
+>
+>>>>>>>>>>Figures 7: Capacitance Values
 
 These are the results for the DC
 >>>>>>>>>>![ExcDC](https://github.com/user-attachments/assets/c24c4658-85d5-4458-8b5e-05f308b73886)
+>
+>>>>>>>>>>Figure 8: Results from the DC
 
 These are the results for the FG
 >>>>>>>>>>![ExcFG](https://github.com/user-attachments/assets/e9fe7ac5-ce5f-45d5-8987-3aeeb2a11d69)
-
+>
+>>>>>>>>>Figure 9: Results from the FG
 
 # Discussion
 When asked if all our resistors and capacitors fall within tolerance, we noticed two that did not. When looking at what the values for the resistor and capacitor came out to be, as well as what type of resistor/capacitor it was, it became clear why they were not in tolerance. Those small of values are almost impossible for the DMM to reliably pick up, especially when accounting for its internal resistance and capacitance. This is why in reality the resistor and capacitor are highly likely to actually be inside tolerance.
+>>>>>
+<img width="947/2" height="382/2" alt="image" src="https://github.com/user-attachments/assets/d3a4bb6b-9cfc-4d50-ac25-e989a27ddf22" />
+
+
 > * For the first highlighted discussion question, it asks whether or not the DC voltages agree with each other. Given the data we collected in lab, its safe to assume that the voltages are within tolerance. In saying this, we are saying that the instruments agree with each other.
 >
 > * For the second highlighted discussion question, it asks if the function generator and values agree with each other. I would again say that they do, 
