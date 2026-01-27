@@ -3,7 +3,7 @@
 * By: Trevor Fryman and Cole Crumbaker
 * Submitted: January 26, 2026 
 # Introduction
-----------------------
+The goal of this lab is to familiarize ourselves with the equipment in the lab as well as do some exercises to help better some fundamental procedures for the future. Reading resistors and capacitors, as well as learning how to use the DCPS, O-scope, and function generator, are some of the things achieved in lab. Reading and testing the resistors and capacitors, we got to see first hand the tolerance of each resistor in action, as well as being reminded to count the internal resistance of the DMM when resistances are small. 
 # Materials
 4 Resistors,
 4 Capacitors
@@ -59,5 +59,5 @@
 # Results
 
 # Discussion
-
+When asked if all our resistors and capacitors fall within tolerance, we noticed two that did not. When looking at what the values for the resistor and capacitor came out to be, as well as what type of resistor/capacitor it was, it became clear why they were not in tolerance. Those small of values are almost impossible for the DMM to reliably pick up, especially when accounting for its internal resistance and capacitance. This is why in reality the resistor and capacitor are highly likely to actually be inside tolerance.
 # Conclusion
