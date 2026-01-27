@@ -75,6 +75,6 @@ When asked if all our resistors and capacitors fall within tolerance, we noticed
 > * For the first highlighted discussion question, it asks whether or not the DC voltages agree with each other. Given the data we collected in lab, its > * safe to assume that the voltages are within tolerance. In saying this, we are saying that the instruments agree with each other.
 >
 > * For the second highlighted discussion question, it asks if the function generator and values agree with each other. I would again say that they do, 
-> * given the voltages, frequencies, and resistors. 
+> given the voltages, frequencies, and resistors. 
 
 # Conclusion
