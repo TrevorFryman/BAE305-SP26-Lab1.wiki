@@ -67,8 +67,7 @@ These are the results for the DC
 >>>>>>>>>>![ExcDC](https://github.com/user-attachments/assets/c24c4658-85d5-4458-8b5e-05f308b73886)
 
 These are the results for the FG
->>>>>>>>>>
-![ExcFG](https://github.com/user-attachments/assets/e9fe7ac5-ce5f-45d5-8987-3aeeb2a11d69)
+>>>>>>>>>>![ExcFG](https://github.com/user-attachments/assets/e9fe7ac5-ce5f-45d5-8987-3aeeb2a11d69)
 
 
 # Discussion
