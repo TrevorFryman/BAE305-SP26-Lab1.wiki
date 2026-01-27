@@ -78,3 +78,4 @@ When asked if all our resistors and capacitors fall within tolerance, we noticed
 > given the voltages, frequencies, and resistors. 
 
 # Conclusion
+The most important things we derived from the experiment were refamiliarizing ourselves with the equipment, learning how to effectively read capacitors, and realigning ourselves with the function generator and DC power supply. Reading capacitors is something that previous classes did not focus on, so it was extremely helpful to do some exercises and learn how to read them. Getting used to the equipment definitely was nice, since it has been a few semesters since physics 2 lab where we last used them. 
